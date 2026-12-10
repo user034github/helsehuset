@@ -763,11 +763,11 @@ footer nav {
 }
 
 .session:has(.tm.tm-ledig):hover {
-	background: rgba(0, 255, 0, 0.05);
+	background: rgba(0, 255, 0, 0.2);
 }
 
 .session:has(.tm.tm-opptatt):hover {
-	background: rgba(255, 0, 0, 0.03);
+	background: rgba(255, 0, 0, 0.15);
 }
 
 details:hover {
