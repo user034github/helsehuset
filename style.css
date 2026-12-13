@@ -255,7 +255,7 @@ a:hover {
 	align-items: center;
 	overflow: hidden;
 }
-#medical-symbol {
+#medical-office {
 	opacity: 0;
 	animation: fadeIn 2s ease 1s forwards;
 }
@@ -1017,7 +1017,7 @@ details:hover {
   	.lead {
 		font-size: 3.84cqw;
 	}
-  	#medical-symbol, .mobile-remove, .btn-sm {
+  	#medical-office, .mobile-remove, .btn-sm {
 		display: none;
 	}
   	.ts-grid {
