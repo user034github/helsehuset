@@ -756,6 +756,20 @@ footer nav {
 .sosiale-medier-tekst {
 	flex-direction: column; gap: 0;
 }
+.week-btn {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.week-btn strong {
+    position: absolute;
+    top: 15px;
+}
+.week-btn span {
+    color: #1c2759;
+}
 .week-btn:hover {
 	background: #E0E5FF;
 }
@@ -770,12 +784,12 @@ footer nav {
 
 .session:has(.tm.tm-ledig):hover {
     border: 1px dashed black;
-	background: rgba(0, 255, 0, 0.2);
+	background: rgba(0, 255, 0, 0.1);
 }
 
 .session:has(.tm.tm-opptatt):hover {
     border: 1px dashed black;
-	background: rgba(255, 0, 0, 0.15);
+	background: rgba(255, 0, 0, 0.08);
 }
 
 details:hover {
@@ -996,6 +1010,12 @@ details:hover {
 		align-items: center;
 		padding: 0 0.312vw 0.65vh;
 	}
+    .week-btn strong {
+        top: auto;
+    }
+    .week-btn span {
+        display: none;
+    }
   	.tm.tm-ledig, .tm.tm-opptatt {
 		padding-top: 1.04vh;
 	}
