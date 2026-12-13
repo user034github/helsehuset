@@ -5,18 +5,18 @@
     <meta charset="utf-8">
     <link rel="canonical" href="https://www.helsehuset.es/">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Medical services in Arguineguín — experienced doctors with broad expertise.
+    <meta name="desc" content="Medical services in Arguineguín — experienced doctors with broad expertise.
         We have precise diagnostics and good medical and aesthetic treatments.">
     <meta name="google" content="notranslate">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Det Norske Helsehuset — Doctor's office in Arguineguín">
-    <meta name="twitter:description" content="Medical services in Arguineguín — experienced doctors with broad expertise.
+    <meta name="twitter:desc" content="Medical services in Arguineguín — experienced doctors with broad expertise.
         We have precise diagnostics and good medical and aesthetic treatments.">
     <meta property="og:url" content="https://www.helsehuset.es/">
     <meta property="og:site_name" content="Det Norske Helsehuset"
     <meta property="og:title" content="Det Norske Helsehuset — Doctor's office in Arguineguín">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="Medical services in Arguineguín">
+    <meta property="og:desc" content="Medical services in Arguineguín">
     <meta property="og:image" content="https://www.helsehuset.es/images/icon-logo-web.png">
     <meta property="og:locale" content="en_US">
     <meta name="theme-color" content="#1C2759">
@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="../style.css">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32x32.png">
-    <!-- <link rel="manifest" href="../site.webmanifest"> -->
+    <link rel="manifest" href="../site.webmanifest">
     <script src="../script.js" defer></script>
     <script type="application/ld+json">
         {
@@ -40,7 +40,7 @@
     <header class="nav">
         <div class="nav-in">
             <div class="wrap nav-in">
-                <a class="logo" onclick="countdown_reset();">
+                <a class="logo" onclick="cd_renew();">
                     <img src="../images/icon-logo-web.png" alt="The logo image of Det Norske Helsehuset">
                     <span id="kontorNavn">Det Norske Helsehuset</span>
                 </a>
@@ -49,20 +49,20 @@
                     <a class="mobile-remove" href="#om-oss">About us</a>
                     <a class="mobile-remove" href="#finn-oss">Find us</a>
                     <a class="mobile-remove" href="#spørsmål">Questions</a>
-                    <a class="mobile-remove btn btn-sm" href="#tjenester" onclick="countdown_reset();">Booking</a>
+                    <a class="mobile-remove btn btn-sm" href="#tjenester" onclick="cd_renew();">Booking</a>
                     <a id="kontakt" data-action="#k-skjema" onclick="kontaktSkjema()">Contact us</a>
-                    <div id="mobile-kontakt-language">
+                    <div id="mobile-kontakt-lang">
                         <a id="mobile-kontakt" data-action="#k-skjema" onclick="kontaktSkjema()">Contact us</a>
-                        <div id="mobile-language">
-                            <a class="inactive-language" href="../no/" onclick="selectLanguage()">NO</a>
-                            <a class="active-language" href="../en/" onclick="selectLanguage()">EN</a>
+                        <div id="mobile-lang">
+                            <a class="inactive-lang" href="/no/" onclick="selectLang()">NO</a>
+                            <a class="active-lang" href="/en/" onclick="selectLang()">EN</a>
                         </div>
                     </div>
                 </nav>
             </div>
-            <div id="desktop-language">
-                <a class="inactive-language" href="../no/" onclick="selectLanguage()">NO</a>
-                <a class="active-language" href="../en/" onclick="selectLanguage()">EN</a>
+            <div id="desktop-lang">
+                <a class="inactive-lang" href="/no/" onclick="selectLang()">NO</a>
+                <a class="active-lang" href="/en/" onclick="selectLang()">EN</a>
             </div>
         </div>
     </header>
@@ -83,7 +83,7 @@
                     <p class="lead">Your doctor's office in Arguineguín. Experienced doctors with broad expertise have your health in focus ─ 7 days a week.</p>
                     <div class="actioncall-row">
                         <a class="btn" id="btn-se" href="#tjenester">See services</a>
-                        <a class="btn btn-dark" href="#kalender" onclick="countdown_reset();">See availability</a>
+                        <a class="btn btn-dark" href="#kalender" onclick="cd_renew();">See availability</a>
                     </div>
                 </div>
                 <img id="medical-office" src="../images/office.png" alt="Inside the medical office">
@@ -239,7 +239,7 @@
                 <h2 id="r_title">Placeholder</h2>
                 <input type="text" id="name" name="name" placeholder="First and last name" required>
                 <input type="tel" id="phone" name="phone" placeholder="Phone (incl. country code)" required>
-                <textarea id="description" placeholder="A short description (max. 150 characters)" maxlength="150"></textarea>
+                <textarea id="desc" placeholder="A short desc (max. 150 characters)" maxlength="150"></textarea>
                 <button type="button" id="send" data-action="#t-sendt" onclick="send(this)">Send in</button>
             </div>
             <div class="wrap">
@@ -258,13 +258,13 @@
                             <button class="week-edit-down" onclick="change(-1)"><strong>-</strong></button>
                         </div>
                         <div class="mobile-days">
-                            <button type="button" class="week-btn" data-num="0" data-selected="false"><strong>Monday</strong></button>
-                            <button type="button" class="week-btn" data-num="1" data-selected="false"><strong>Tuesday</strong></button>
-                            <button type="button" class="week-btn" data-num="2" data-selected="false"><strong>Wednesday</strong></button>
-                            <button type="button" class="week-btn" data-num="3" data-selected="false"><strong>Thursday</strong></button>
-                            <button type="button" class="week-btn" data-num="4" data-selected="false"><strong>Friday</strong></button>
-                            <button type="button" class="week-btn" data-num="5" data-selected="false"><strong>Saturday</strong></button>
-                            <button type="button" class="week-btn" data-num="6" data-selected="false"><strong>Sunday</strong></button>
+                            <button type="button" class="week-btn" data-num="0" data-selected="false"><strong>Monday</strong><span>Available: 24/24</span></button>
+                            <button type="button" class="week-btn" data-num="1" data-selected="false"><strong>Tuesday</strong><span>Available: 24/24</span></button>
+                            <button type="button" class="week-btn" data-num="2" data-selected="false"><strong>Wednesday</strong><span>Available: 24/24</span></button>
+                            <button type="button" class="week-btn" data-num="3" data-selected="false"><strong>Thursday</strong><span>Available: 24/24</span></button>
+                            <button type="button" class="week-btn" data-num="4" data-selected="false"><strong>Friday</strong><span>Available: 24/24</span></button>
+                            <button type="button" class="week-btn" data-num="5" data-selected="false"><strong>Saturday</strong><span>Available: 24/24</span></button>
+                            <button type="button" class="week-btn" data-num="6" data-selected="false"><strong>Sunday</strong><span>Available: 24/24</span></button>
                         </div>
                     </div>
                     <br>
@@ -555,7 +555,7 @@
     </div>
     <footer>
         <div class="wrap foot-in">
-            <a class="logo" onclick="countdown_reset();">
+            <a class="logo" onclick="cd_renew();">
                 <img src="../images/icon-logo-web.png" alt="Det Norske Helsehuset's logo image">
                 <span>Det Norske Helsehuset</span>
             </a>
