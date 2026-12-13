@@ -17,7 +17,7 @@ body {
 	cursor: default;
 	margin: 0;
 	background: #ffffff;
-	color: #1c2759;
+	color: #3E4A82;
 	font: 450 17px/1.5 "Segoe UI", sans-serif;
 }
 svg, img {
@@ -49,6 +49,7 @@ h2 {
 	letter-spacing: -.02em;
 }
 h3 {
+    color: #1c2759;
 	font-weight: 700;
 	font-size: 1.1rem;
 	line-height: 1.3;
@@ -61,7 +62,7 @@ h3 {
 	max-width: 40vw;
 }
 .section-head.center a {
-	text-decoration: underline;
+	text-decoration: underline dotted;
 }
 .section-head.center a:hover {
 	text-decoration: none;
@@ -91,27 +92,25 @@ h3 {
 	scroll-margin-top: 7.19vh;
 	background: transparent;
 }
-.registrering input {
-	padding-left: 10px;
-}
 .registrering input, textarea, #send {
 	width: 50%;
 	border-radius: 14px;
 	color: gray;
-	border: 1px solid #12142e;
+	border: 1px solid #3E4A82;
 	height: 6.53vh;
 	font-size: 25px;
 	padding-left: 0.62vw;
 	padding-right: 0.62vw;
 	font-family: "Arial";
 }
-
+.registrering input {
+	padding-left: 10px;
+}
 .registrering input, textarea {
 	background-color: rgba(255, 255, 255, 0.3);
 }
-
 #send {
-	background: #12142e;
+	background: #3E4A82;
 	color: #ffffff;
 }
 #send:hover {
@@ -144,14 +143,14 @@ a:hover {
 	cursor: pointer;
 }
 #kontakt {
-	color: #ffffff;
+	color: #1c2759;
 }
 #mobile-kontakt {
-	color: #8e90b0;
+	color: white;
 }
 #kontakt:hover, #mobile-kontakt:hover {
 	cursor: pointer;
-	color: #EBEBEB;
+	color: #4D5BA1;
 }
 .mobile-days {
 	display: flex;
@@ -160,34 +159,34 @@ a:hover {
 	width: 100%;
 	gap: 0.625vw;
 }
-#mobile-language, #desktop-language {
+#mobile-lang, #desktop-lang {
 	display: flex;
 	position: fixed;
 	gap: 4px;
 	padding: 4px;
-	background: #3E4A82;
+    background: lightgray;
 	border-radius: 20px;
 	right: 0;
 	margin-right: 1.25vw;
 	min-width: 90px;
 	flex: 1;
 }
-#mobile-language a, #desktop-language a {
+#mobile-lang a, #desktop-lang a {
 	padding: 6px 12px;
 	border-radius: 16px;
 	text-decoration: none;
-	color: #8e90b0;
+	color: #1c2759;
 	font: 600 12px sans-serif;
 }
-#mobile-language .active-language, #desktop-language .active-language {
-	background: #1c2759;
+#mobile-lang .active-lang, #desktop-lang .active-lang {
+	background: #3E4A82;
 	color: white;
 }
-#mobile-kontakt-language {
+#mobile-kontakt-lang {
 	display: none;
 }
-.inactive-language:hover {
-	color: white !important;
+.inactive-lang:hover {
+	color: #4D5BA1 !important;
 }
 .btn {
 	display: inline-flex;
@@ -210,32 +209,36 @@ a:hover {
 }
 .btn-sm {
 	padding: 0 18px;
+    border: 1px solid #1c2759;
 	font-size: .92rem;
-	color: color-mix(in srgb, #1c2759 90%, transparent);
+	color: #1c2759;
 }
 .btn-sm:hover {
-	background: #EBEBEB;
-}
-.btn-dark {
-	background: #12142e;
-	color: #ffffff;
-}
-.btn-dark:hover {
-	background: #1c2759;
-	color: #ffffff;
+	background: #3E4A82;
+    color: white;
 }
 #btn-se {
-	border: 1px solid #12142e;
-	color: #12142e;
-	background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid #3E4A82;
+	color: white;
+	background-color: #3E4A82;
 }
 #btn-se:hover {
-	background-color: rgba(255, 255, 255, 0.25);
+    color: #3E4A82;
+	background-color: rgba(255, 255, 255, 0.5);
+}
+.btn-dark {
+	border: 1px solid #3E4A82;
+	color: #3E4A82;
+	background-color: rgba(255, 255, 255, 0.5);
+}
+.btn-dark:hover {
+    color: white;
+	background-color: #3E4A82;
 }
 .velg-btn {
-	border: 1px solid #12142e;
+	border: 1px solid #3E4A82;
 	color: #ffffff;
-	background: #12142e;
+	background: #3E4A82;
 }
 .velg-btn-valgt {
 	background: #12142e;
@@ -274,16 +277,19 @@ a:hover {
 	text-decoration: none;
 	letter-spacing: -.01em;
 }
-.logo span {
-	color: #ffffff;
+body .logo span {
+	color: #1C2759;
+}
+footer .logo span {
+	color: white;
 }
 .nav {
 	position: sticky;
 	top: 0;
 	z-index: 20;
-	background: color-mix(in srgb, #1c2759 90%, transparent);
+	background: color-mix(in srgb, white 90%, transparent);
 	backdrop-filter: blur(2px);
-	border-bottom: 1px solid rgba(255, 255 ,255 ,.2);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
 }
 .nav-in {
 	height: 13.07vh;
@@ -299,13 +305,13 @@ a:hover {
 }
 .menu a:not(.btn) {
 	text-decoration: none;
-	color: #8e90b0;
+	color: #1C2759;
 	font-weight: 500;
 	font-size: .95rem;
 	transition: color .2s;
 }
 .menu a:not(.btn):hover {
-	color: #ffffff;
+	color: #4D5BA1;
 }
 
 h1 {
@@ -372,7 +378,7 @@ h1 {
 	margin-top: 5.5vh;
 }
 .grad {
-	background: #bb2031;
+	background: #E6273C;
 	background-clip: text;
 	color: transparent;
 }
@@ -391,7 +397,7 @@ h1 {
 .ansatte {
 	border-radius: 16px;
 	overflow: hidden;
-	background-color: rgba(28, 39, 89, 0.95);
+	background-color: #C2C2C2;
 	border: none;
 	transition: transform .3s, border-color .3s;
 	clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%, 0 5%);
@@ -411,16 +417,16 @@ h1 {
 .ansatte-info {
 	position: relative;
 	padding: 2.35vh 1.25vw 2.87vh;
-	color: #ffffff;
+	color: #3E4A82;
 }
 .ansatte-info p {
-	color: #8e90b0;
+	color: #3E4A82;
 	font-size: .88rem;
 }
 .ansatte-info .talk {
 	margin-top: 1.30vh;
-	color: lightgray;
-	font-size: 1vw;
+	color: #3E4A82;
+	font-size: 0.95vw;
 }
 .om-oss {
 	scroll-margin-top: -7.18vh;
@@ -711,7 +717,7 @@ summary {
 footer {
 	padding: 3.22vh 0;
 	border-top: 1px solid rgba(255, 255 ,255 ,.2);
-	background-color: #12142e;
+	background-color: #1C2759;
 }
 .foot-in {
 	display: flex;
@@ -728,7 +734,7 @@ footer nav {
 	justify-content: space-between;
 }
 footer nav a, footer p {
-	color: #8e90b0;
+	color: lightgray;
 	text-decoration: none;
 	font-size: .95rem;
 }
@@ -739,7 +745,7 @@ footer nav h3 {
 	color: white;
 }
 footer nav span {
-	color: #8e90b0;
+	color: white;
 }
 footer nav {
 	gap: 30px;
@@ -763,10 +769,12 @@ footer nav {
 }
 
 .session:has(.tm.tm-ledig):hover {
+    border: 1px dashed black;
 	background: rgba(0, 255, 0, 0.2);
 }
 
 .session:has(.tm.tm-opptatt):hover {
+    border: 1px dashed black;
 	background: rgba(255, 0, 0, 0.15);
 }
 
@@ -796,8 +804,12 @@ details:hover {
 	color: white;
 	box-shadow: 0 5px 22px #0003;
     font-size: 35px;
-    background: rgb(28, 39, 89);
+    background: #3E4A82;
     cursor: pointer;
+}
+
+#spørsmål-chat-toggle:hover {
+    background-color: #1c2759;
 }
 
 #spørsmål-chat-toggle:focus-visible, #spørsmål-chat-send:focus-visible,
@@ -907,17 +919,17 @@ details:hover {
  	#kontakt {
 		display: none;
 	}
-	#desktop-language {
+	#desktop-lang {
 		display: none;
 	}
- 	#mobile-kontakt-language {
+ 	#mobile-kontakt-lang {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
 		justify-content: center;
 		gap: 3px;
 	}
-  	#mobile-language {
+  	#mobile-lang {
 		position: relative;
 		margin: 0;
 	}
@@ -1015,11 +1027,11 @@ details:hover {
   	.registrering input, textarea, #send {
 		width: 100%;
 	}
-  	#name, #phone, #description {
+  	#name, #phone, #desc {
 		font-size: 20px;
 	}
   	#mobile-kontakt {
-		color: #8e90b0;
+		color: white;
 	}
   	.logo {
 		margin: 0;
@@ -1031,7 +1043,7 @@ details:hover {
   	.actioncall-row {
 		flex-direction: column;
 	}
-  	#mobile-kontakt-language {
+  	#mobile-kontakt-lang {
 		margin: 0;
 	}
   	.lead {
