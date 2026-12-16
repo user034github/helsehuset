@@ -313,7 +313,6 @@ footer .logo span {
 .menu a:not(.btn):hover {
 	color: #4D5BA1;
 }
-
 h1 {
 	margin: 4vh 0 2.87vh;
 	font: 800 clamp(2.6rem, 7vw, 5.6rem)/1 sans-serif;
@@ -793,12 +792,9 @@ button[data-selected="true"].week-btn strong {
     border: 1px dashed black;
 	background: rgba(255, 0, 0, 0.08);
 }
-
 details:hover {
 	background: #F4F5FF;
 }
-
-/* Chat */
 #spørsmål-chat, #spørsmål-chat * {
     box-sizing: border-box;
 }
@@ -811,7 +807,6 @@ details:hover {
 	font: 15px/1.35 "Segoe UI", sans-serif;
     z-index: 999999;
 }
-
 #spørsmål-chat-toggle {
     width: 78px;
     height: 78px;
@@ -823,16 +818,13 @@ details:hover {
     background: #3E4A82;
     cursor: pointer;
 }
-
 #spørsmål-chat-toggle:hover {
     background-color: #1c2759;
 }
-
 #spørsmål-chat-toggle:focus-visible, #spørsmål-chat-send:focus-visible,
 #spørsmål-chat-input:focus-visible, #spørsmål-chat-close:focus-visible {
     outline: none;
 }
-
 #spørsmål-chat-panel {
     display: none;
     position: absolute;
@@ -847,12 +839,10 @@ details:hover {
     box-shadow: 0 12px 40px #0002;
     overflow: hidden;
 }
-
 #spørsmål-chat-panel.is-open {
     display: flex;
     flex-direction: column;
 }
-
 .spørsmål-chat-header {
     display: flex;
     align-items: center;
@@ -861,11 +851,9 @@ details:hover {
     justify-content: space-between;
     padding: 14px 16px;
 }
-
 .spørsmål-chat-title {
     font-weight: 650;
 }
-
 #spørsmål-chat-close {
     border: 0;
     background: transparent;
@@ -875,7 +863,6 @@ details:hover {
     cursor: pointer;
     line-height: 1;
 }
-
 #spørsmål-chat-messages {
     flex: 1;
 	flex-direction: column;
@@ -884,7 +871,6 @@ details:hover {
     gap: 10px;
 	overflow-y: auto;
 }
-
 .spørsmål-chat-message {
 	border-radius: 13px;
     padding: 10px 12px;
@@ -892,24 +878,20 @@ details:hover {
 	max-width: 90%;
     overflow-wrap: anywhere;
 }
-
 .spørsmål-chat-message.bot {
     background: #E6E8EB;
     align-self: flex-start;
 }
-
 .spørsmål-chat-message.user {
     background: #E6E8EB;
     align-self: flex-end;
 }
-
 .spørsmål-chat-form {
     display: flex;
 	border-top: 1px solid #E0E2E6;
     gap: 8px;
     padding: 12px;
 }
-
 #spørsmål-chat-input {
     flex: 1;
 	color: inherit;
@@ -919,7 +901,6 @@ details:hover {
     border-radius: 10px;
 	min-width: 0;
 }
-
 #spørsmål-chat-send {
     border: 0;
     border-radius: 10px;
@@ -949,6 +930,9 @@ details:hover {
 		position: relative;
 		margin: 0;
 	}
+    #mobile-kontakt {
+        color: #1c2759;
+    }
 }
 
 @media (max-width: 1230px) {
@@ -1053,7 +1037,7 @@ details:hover {
 		font-size: 20px;
 	}
   	#mobile-kontakt {
-		color: white;
+		color: #1c2759;
 	}
   	.logo {
 		margin: 0;
